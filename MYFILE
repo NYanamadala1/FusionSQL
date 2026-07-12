@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 mY FILE
 test me
 
 jjhhhhhhh
+=======
+SELECT * FROM EGP_SYSTEM_ITEMS_B;
+>>>>>>> NEWBRANCH
